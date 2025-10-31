@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color: #6E06F2;
+    --secudary-color : #24262F;
+    --font-color: #4E525F;
+    --fundo:#FCFCFD;
+    font-size: 62.5%; 
+
+}
+body{
+    font-family: "Poppins", sans-serif;
+    color: var(--font-color);
+    background: var(--fundo);
+}
+.flex{
+    display: flex;
+}
+
+.enf {
+    color: var(--primary-color);
+}
+
+ul ,li {
+   list-style-type: none;
+}
+li:hover {
+    color: var(--primary-color);
+}
+
+header{
+    font-weight: 600;
+    color: var(--font-color);
+}
+
+.strong {
+    color: var(--secudary-color)
+}
+
+h1{
+    font-size: 5rem;
+}
+input{
+    border-radius: 10px;
+    padding:  0 2rem ;
+}
+
+.contato, .contato:hover{
+    background: var(--primary-color);
+    color: beige;
+}
+
+input:hover{
+    background: var(--secudary-color);
+    color:beige ;
+}
